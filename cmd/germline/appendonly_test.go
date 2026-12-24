@@ -7,6 +7,8 @@ import (
 	"os/exec"
 	"path/filepath"
 	"testing"
+
+	_ "github.com/justinstimatze/germline/internal/testutil" // clears GIT_*
 )
 
 // TestAppendOnlyHoldsForAProjectInASubdirectory is the layout a pilot uses: the
