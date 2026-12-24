@@ -12,6 +12,7 @@ import (
 
 	"github.com/justinstimatze/germline"
 	"github.com/justinstimatze/germline/internal/project"
+	_ "github.com/justinstimatze/germline/internal/testutil" // clears GIT_*
 	"github.com/justinstimatze/germline/pkg/boundary"
 )
 

@@ -8,6 +8,7 @@ import (
 	"testing"
 
 	"github.com/justinstimatze/germline/internal/approve"
+	_ "github.com/justinstimatze/germline/internal/testutil" // clears GIT_*
 )
 
 func git(t *testing.T, dir string, args ...string) {
